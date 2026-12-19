@@ -30,11 +30,11 @@ This repository contains only the binary distribution: a `Package.swift` whose b
 the XCFramework attached to each [release](https://github.com/mhmadidris/pulse-monitoring-ios/releases). Swift Package Manager verifies its checksum.
 No GitHub account or token is needed.
 
-In Xcode, choose **File → Add Package Dependencies**, enter `https://github.com/mhmadidris/pulse-monitoring-ios`, and pick version `0.1.9`.
+In Xcode, choose **File → Add Package Dependencies**, enter `https://github.com/mhmadidris/pulse-monitoring-ios`, and pick version `0.1.10`.
 Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/mhmadidris/pulse-monitoring-ios", from: "0.1.9"),
+.package(url: "https://github.com/mhmadidris/pulse-monitoring-ios", from: "0.1.10"),
 // Dependency on the app target:
 .product(name: "PulseMonitoring", package: "pulse-monitoring-ios"),
 ```
@@ -398,6 +398,10 @@ From 0.1.9 the built-in popups match the Flutter UI: maintenance and updates are
 (blocking ones have no handle and cannot be dismissed; others close by swipe down, outside tap or Back),
 new features and banners are a dialog with an icon tile or image, a page indicator and Lanjut/Mengerti
 with Nanti/Kembali.
+
+From 0.1.10 a cached maintenance stops blocking the app when the feed has not been refreshed for
+`maintenanceMaxAge` seconds (default 6 hours), e.g. while the Pulse API is unreachable. It returns
+with the next successful refresh. `0` keeps a cached maintenance indefinitely, as before.
 
 ## Notifications from the dashboard
 

@@ -1,5 +1,5 @@
 // swift-tools-version:5.9
-// Binary distribution of the PulseMonitoring iOS SDK 0.1.9. The XCFramework is attached to the
+// Binary distribution of the PulseMonitoring iOS SDK 0.1.10. The XCFramework is attached to the
 // GitHub release of this tag; Swift Package Manager verifies the checksum below.
 import PackageDescription
 
@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PulseMonitoring",
-            url: "https://github.com/mhmadidris/pulse-monitoring-ios/releases/download/0.1.9/PulseMonitoring-0.1.9.xcframework.zip",
-            checksum: "0c626f7c2b4b6bcf02c0e7b89899c9040e2bc29a91f0d409794c403bfa6b3676"
+            url: "https://github.com/mhmadidris/pulse-monitoring-ios/releases/download/0.1.10/PulseMonitoring-0.1.10.xcframework.zip",
+            checksum: "7a96d2a7b162c552a8d5592d9a88acc44e6e3b63992a503c68bbf10f4b369286"
         ),
     ]
 )
